@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppCitas.MainPage"
+             Title="Menú Principal">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label 
+            x:Name="SaludoLabel"
+            Text="¡Hola, Usuario!"
+            FontSize="22"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Label 
+            Text="Selecciona un módulo:"
+            FontSize="18"
+            HorizontalOptions="Center"
+            Margin="0,0,0,20"/>
+
+        <Button 
+            x:Name="MeretricesButton"
+            Text="Gestionar Meretrices"
+            Clicked="OnMeretricesClicked" />
+
+        <Button 
+            x:Name="ClientesButton"
+            Text="Gestionar Clientes"
+            Clicked="OnClientesClicked" />
+
+        <Button 
+            x:Name="VentasButton"
+            Text="Gestionar Ventas"
+            Clicked="OnVentasClicked" />
+
+        <Button 
+            x:Name="ReportesButton"
+            Text="Ver Reportes"
+            Clicked="OnReportesClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>
